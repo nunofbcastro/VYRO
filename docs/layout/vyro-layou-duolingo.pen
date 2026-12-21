@@ -4399,7 +4399,7 @@
                               "width": 92,
                               "height": 92,
                               "stroke": "$border",
-                              "strokeWidth": 9,
+                              "strokeWidth": 11,
                               "fill": "#00000000"
                             },
                             {
@@ -4411,7 +4411,7 @@
                               "width": 104,
                               "height": 104,
                               "stroke": "$accent",
-                              "strokeWidth": 9,
+                              "strokeWidth": 11,
                               "strokeLinecap": "round",
                               "fill": "#00000000",
                               "geometry": "M52 6a46 46 0 1 1-41.6 65.6",
@@ -4421,6 +4421,36 @@
                                 104,
                                 104
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "eRJry",
+                              "x": 12,
+                              "y": 37,
+                              "name": "CentroAnelValor",
+                              "width": 80,
+                              "fill": "$eel",
+                              "fontFamily": "Baloo 2",
+                              "fontSize": 25,
+                              "fontWeight": "700",
+                              "textAlign": "center",
+                              "content": "68%",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "RPWaz",
+                              "x": 12,
+                              "y": 65,
+                              "name": "CentroAnelLabel",
+                              "width": 80,
+                              "fill": "$wolf",
+                              "fontFamily": "Nunito",
+                              "fontSize": 10,
+                              "fontWeight": "600",
+                              "textAlign": "center",
+                              "content": "do dia",
+                              "textGrowth": "fixed-width"
                             }
                           ]
                         },
@@ -5340,7 +5370,7 @@
                   "id": "vMHU3",
                   "name": "Barra",
                   "width": "fill_container",
-                  "height": 72,
+                  "height": 52,
                   "stroke": "$border",
                   "strokeWidth": {
                     "top": 2,
@@ -5350,9 +5380,12 @@
                   },
                   "strokeAlignment": "inner",
                   "fill": "$surface",
-                  "cornerRadius": 20,
+                  "cornerRadius": 26,
                   "gap": 2,
-                  "padding": 6,
+                  "padding": [
+                    4,
+                    6
+                  ],
                   "children": [
                     {
                       "type": "frame",
@@ -5368,8 +5401,10 @@
                           "type": "frame",
                           "id": "xbjMt",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "$accent-soft",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -5391,7 +5426,7 @@
                                   "name": "Traço grid",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -5407,16 +5442,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "Tm7oX",
-                          "name": "LabelTab",
-                          "fill": "$accent",
-                          "fontFamily": "Baloo 2",
-                          "fontSize": 10.5,
-                          "fontWeight": "800",
-                          "content": "Início"
                         }
                       ]
                     },
@@ -5434,8 +5459,10 @@
                           "type": "frame",
                           "id": "W0Lj5",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -5457,7 +5484,7 @@
                                   "name": "Traço utensils",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -5473,16 +5500,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "b1m8uJ",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Nutrição"
                         }
                       ]
                     },
@@ -5500,8 +5517,10 @@
                           "type": "frame",
                           "id": "BlqzH",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -5523,7 +5542,7 @@
                                   "name": "Traço dumbbell",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -5539,16 +5558,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "FJkmp",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Treino"
                         }
                       ]
                     },
@@ -5566,8 +5575,10 @@
                           "type": "frame",
                           "id": "DFPFb",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -5589,7 +5600,7 @@
                                   "name": "Traço chart",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -5605,16 +5616,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "Qkkvk",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Progresso"
                         }
                       ]
                     },
@@ -5632,8 +5633,10 @@
                           "type": "frame",
                           "id": "mHEqQ",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -5655,7 +5658,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -5676,7 +5679,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -5692,16 +5695,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "EPaoU",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Perfil"
                         }
                       ]
                     }
@@ -6029,7 +6022,7 @@
                               "width": 92,
                               "height": 92,
                               "stroke": "$border",
-                              "strokeWidth": 9,
+                              "strokeWidth": 11,
                               "fill": "#00000000"
                             },
                             {
@@ -6041,7 +6034,7 @@
                               "width": 104,
                               "height": 104,
                               "stroke": "$accent",
-                              "strokeWidth": 9,
+                              "strokeWidth": 11,
                               "strokeLinecap": "round",
                               "fill": "#00000000",
                               "geometry": "M52 6a46 46 0 1 1-41.6 65.6",
@@ -6051,6 +6044,36 @@
                                 104,
                                 104
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "UqmwJ",
+                              "x": 12,
+                              "y": 37,
+                              "name": "CentroAnelValor",
+                              "width": 80,
+                              "fill": "$eel",
+                              "fontFamily": "Baloo 2",
+                              "fontSize": 25,
+                              "fontWeight": "700",
+                              "textAlign": "center",
+                              "content": "68%",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rifP1",
+                              "x": 12,
+                              "y": 65,
+                              "name": "CentroAnelLabel",
+                              "width": 80,
+                              "fill": "$wolf",
+                              "fontFamily": "Nunito",
+                              "fontSize": 10,
+                              "fontWeight": "600",
+                              "textAlign": "center",
+                              "content": "do dia",
+                              "textGrowth": "fixed-width"
                             }
                           ]
                         },
@@ -6970,7 +6993,7 @@
                   "id": "NOTIR",
                   "name": "Barra",
                   "width": "fill_container",
-                  "height": 72,
+                  "height": 52,
                   "stroke": "$border",
                   "strokeWidth": {
                     "top": 2,
@@ -6980,9 +7003,12 @@
                   },
                   "strokeAlignment": "inner",
                   "fill": "$surface",
-                  "cornerRadius": 20,
+                  "cornerRadius": 26,
                   "gap": 2,
-                  "padding": 6,
+                  "padding": [
+                    4,
+                    6
+                  ],
                   "children": [
                     {
                       "type": "frame",
@@ -6998,8 +7024,10 @@
                           "type": "frame",
                           "id": "vWK6s",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "$accent-soft",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -7021,7 +7049,7 @@
                                   "name": "Traço grid",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -7037,16 +7065,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "EDTp9",
-                          "name": "LabelTab",
-                          "fill": "$accent",
-                          "fontFamily": "Baloo 2",
-                          "fontSize": 10.5,
-                          "fontWeight": "800",
-                          "content": "Início"
                         }
                       ]
                     },
@@ -7064,8 +7082,10 @@
                           "type": "frame",
                           "id": "lCZ42",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -7087,7 +7107,7 @@
                                   "name": "Traço utensils",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -7103,16 +7123,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "Q8Y72l",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Nutrição"
                         }
                       ]
                     },
@@ -7130,8 +7140,10 @@
                           "type": "frame",
                           "id": "FBaCu",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -7153,7 +7165,7 @@
                                   "name": "Traço dumbbell",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -7169,16 +7181,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "unUey",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Treino"
                         }
                       ]
                     },
@@ -7196,8 +7198,10 @@
                           "type": "frame",
                           "id": "CssJD",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -7219,7 +7223,7 @@
                                   "name": "Traço chart",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -7235,16 +7239,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "fynId",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Progresso"
                         }
                       ]
                     },
@@ -7262,8 +7256,10 @@
                           "type": "frame",
                           "id": "V6ZWS",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -7285,7 +7281,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -7306,7 +7302,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -7322,16 +7318,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "bAApx",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Perfil"
                         }
                       ]
                     }
@@ -7656,8 +7642,38 @@
                               "width": 92,
                               "height": 92,
                               "stroke": "$border",
-                              "strokeWidth": 9,
+                              "strokeWidth": 11,
                               "fill": "#00000000"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BZkiV",
+                              "x": 12,
+                              "y": 37,
+                              "name": "CentroAnelValor",
+                              "width": 80,
+                              "fill": "$eel",
+                              "fontFamily": "Baloo 2",
+                              "fontSize": 25,
+                              "fontWeight": "700",
+                              "textAlign": "center",
+                              "content": "0%",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kfGQh",
+                              "x": 12,
+                              "y": 65,
+                              "name": "CentroAnelLabel",
+                              "width": 80,
+                              "fill": "$wolf",
+                              "fontFamily": "Nunito",
+                              "fontSize": 10,
+                              "fontWeight": "600",
+                              "textAlign": "center",
+                              "content": "do dia",
+                              "textGrowth": "fixed-width"
                             }
                           ]
                         },
@@ -8614,7 +8630,7 @@
                   "id": "YTT0B",
                   "name": "Barra",
                   "width": "fill_container",
-                  "height": 72,
+                  "height": 52,
                   "stroke": "$border",
                   "strokeWidth": {
                     "top": 2,
@@ -8624,9 +8640,12 @@
                   },
                   "strokeAlignment": "inner",
                   "fill": "$surface",
-                  "cornerRadius": 20,
+                  "cornerRadius": 26,
                   "gap": 2,
-                  "padding": 6,
+                  "padding": [
+                    4,
+                    6
+                  ],
                   "children": [
                     {
                       "type": "frame",
@@ -8642,8 +8661,10 @@
                           "type": "frame",
                           "id": "aYOmM",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "$accent-soft",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -8665,7 +8686,7 @@
                                   "name": "Traço grid",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -8681,16 +8702,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "iTITS",
-                          "name": "LabelTab",
-                          "fill": "$accent",
-                          "fontFamily": "Baloo 2",
-                          "fontSize": 10.5,
-                          "fontWeight": "800",
-                          "content": "Início"
                         }
                       ]
                     },
@@ -8708,8 +8719,10 @@
                           "type": "frame",
                           "id": "UWYV0",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -8731,7 +8744,7 @@
                                   "name": "Traço utensils",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -8747,16 +8760,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "YTfLm",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Nutrição"
                         }
                       ]
                     },
@@ -8774,8 +8777,10 @@
                           "type": "frame",
                           "id": "E3J2WP",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -8797,7 +8802,7 @@
                                   "name": "Traço dumbbell",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -8813,16 +8818,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "MdF78",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Treino"
                         }
                       ]
                     },
@@ -8840,8 +8835,10 @@
                           "type": "frame",
                           "id": "tBegB",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -8863,7 +8860,7 @@
                                   "name": "Traço chart",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -8879,16 +8876,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "qy4Ts",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Progresso"
                         }
                       ]
                     },
@@ -8906,8 +8893,10 @@
                           "type": "frame",
                           "id": "sMuZL",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -8929,7 +8918,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -8950,7 +8939,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -8966,16 +8955,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "ykgXg",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Perfil"
                         }
                       ]
                     }
@@ -10500,7 +10479,7 @@
                   "id": "Z8izxF",
                   "name": "Barra",
                   "width": "fill_container",
-                  "height": 72,
+                  "height": 52,
                   "stroke": "$border",
                   "strokeWidth": {
                     "top": 2,
@@ -10510,9 +10489,12 @@
                   },
                   "strokeAlignment": "inner",
                   "fill": "$surface",
-                  "cornerRadius": 20,
+                  "cornerRadius": 26,
                   "gap": 2,
-                  "padding": 6,
+                  "padding": [
+                    4,
+                    6
+                  ],
                   "children": [
                     {
                       "type": "frame",
@@ -10528,8 +10510,10 @@
                           "type": "frame",
                           "id": "TsLYT",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -10551,7 +10535,7 @@
                                   "name": "Traço grid",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -10567,16 +10551,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "abCQ8",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Início"
                         }
                       ]
                     },
@@ -10594,8 +10568,10 @@
                           "type": "frame",
                           "id": "WVtPG",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "$accent-soft",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -10617,7 +10593,7 @@
                                   "name": "Traço utensils",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -10633,16 +10609,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "cfFuJ",
-                          "name": "LabelTab",
-                          "fill": "$accent",
-                          "fontFamily": "Baloo 2",
-                          "fontSize": 10.5,
-                          "fontWeight": "800",
-                          "content": "Nutrição"
                         }
                       ]
                     },
@@ -10660,8 +10626,10 @@
                           "type": "frame",
                           "id": "xUCe0",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -10683,7 +10651,7 @@
                                   "name": "Traço dumbbell",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -10699,16 +10667,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "qiqIq",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Treino"
                         }
                       ]
                     },
@@ -10726,8 +10684,10 @@
                           "type": "frame",
                           "id": "tvQqN",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -10749,7 +10709,7 @@
                                   "name": "Traço chart",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -10765,16 +10725,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "hezRD",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Progresso"
                         }
                       ]
                     },
@@ -10792,8 +10742,10 @@
                           "type": "frame",
                           "id": "nVZOe",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -10815,7 +10767,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -10836,7 +10788,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -10852,16 +10804,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "mNwwD",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Perfil"
                         }
                       ]
                     }
@@ -15287,7 +15229,7 @@
                   "id": "u4k5u",
                   "name": "Barra",
                   "width": "fill_container",
-                  "height": 72,
+                  "height": 52,
                   "stroke": "$border",
                   "strokeWidth": {
                     "top": 2,
@@ -15297,9 +15239,12 @@
                   },
                   "strokeAlignment": "inner",
                   "fill": "$surface",
-                  "cornerRadius": 20,
+                  "cornerRadius": 26,
                   "gap": 2,
-                  "padding": 6,
+                  "padding": [
+                    4,
+                    6
+                  ],
                   "children": [
                     {
                       "type": "frame",
@@ -15315,8 +15260,10 @@
                           "type": "frame",
                           "id": "BrfG2",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -15338,7 +15285,7 @@
                                   "name": "Traço grid",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -15354,16 +15301,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "TOxiD",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Início"
                         }
                       ]
                     },
@@ -15381,8 +15318,10 @@
                           "type": "frame",
                           "id": "z0SYFM",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -15404,7 +15343,7 @@
                                   "name": "Traço utensils",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -15420,16 +15359,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "hGCfP",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Nutrição"
                         }
                       ]
                     },
@@ -15447,8 +15376,10 @@
                           "type": "frame",
                           "id": "qWKZD",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "$accent-soft",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -15470,7 +15401,7 @@
                                   "name": "Traço dumbbell",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -15486,16 +15417,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "hqC9K",
-                          "name": "LabelTab",
-                          "fill": "$accent",
-                          "fontFamily": "Baloo 2",
-                          "fontSize": 10.5,
-                          "fontWeight": "800",
-                          "content": "Treino"
                         }
                       ]
                     },
@@ -15513,8 +15434,10 @@
                           "type": "frame",
                           "id": "rrlkw",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -15536,7 +15459,7 @@
                                   "name": "Traço chart",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -15552,16 +15475,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "oh5fW",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Progresso"
                         }
                       ]
                     },
@@ -15579,8 +15492,10 @@
                           "type": "frame",
                           "id": "m88bs",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -15602,7 +15517,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -15623,7 +15538,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -15639,16 +15554,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "IYwhV",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Perfil"
                         }
                       ]
                     }
@@ -19261,7 +19166,7 @@
                   "id": "ORutP",
                   "name": "Barra",
                   "width": "fill_container",
-                  "height": 72,
+                  "height": 52,
                   "stroke": "$border",
                   "strokeWidth": {
                     "top": 2,
@@ -19271,9 +19176,12 @@
                   },
                   "strokeAlignment": "inner",
                   "fill": "$surface",
-                  "cornerRadius": 20,
+                  "cornerRadius": 26,
                   "gap": 2,
-                  "padding": 6,
+                  "padding": [
+                    4,
+                    6
+                  ],
                   "children": [
                     {
                       "type": "frame",
@@ -19289,8 +19197,10 @@
                           "type": "frame",
                           "id": "rWai3",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -19312,7 +19222,7 @@
                                   "name": "Traço grid",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -19328,16 +19238,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "GhQKV",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Início"
                         }
                       ]
                     },
@@ -19355,8 +19255,10 @@
                           "type": "frame",
                           "id": "o496X",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -19378,7 +19280,7 @@
                                   "name": "Traço utensils",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -19394,16 +19296,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "PB7HE",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Nutrição"
                         }
                       ]
                     },
@@ -19421,8 +19313,10 @@
                           "type": "frame",
                           "id": "Bvalq",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -19444,7 +19338,7 @@
                                   "name": "Traço dumbbell",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -19460,16 +19354,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "LjcvJ",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Treino"
                         }
                       ]
                     },
@@ -19487,8 +19371,10 @@
                           "type": "frame",
                           "id": "JlAJg",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "$accent-soft",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -19510,7 +19396,7 @@
                                   "name": "Traço chart",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -19526,16 +19412,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "VscW8",
-                          "name": "LabelTab",
-                          "fill": "$accent",
-                          "fontFamily": "Baloo 2",
-                          "fontSize": 10.5,
-                          "fontWeight": "800",
-                          "content": "Progresso"
                         }
                       ]
                     },
@@ -19553,8 +19429,10 @@
                           "type": "frame",
                           "id": "MsttR",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -19576,7 +19454,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -19597,7 +19475,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -19613,16 +19491,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "K4LKqB",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Perfil"
                         }
                       ]
                     }
@@ -21745,7 +21613,7 @@
                   "id": "pLJ77",
                   "name": "Barra",
                   "width": "fill_container",
-                  "height": 72,
+                  "height": 52,
                   "stroke": "$border",
                   "strokeWidth": {
                     "top": 2,
@@ -21755,9 +21623,12 @@
                   },
                   "strokeAlignment": "inner",
                   "fill": "$surface",
-                  "cornerRadius": 20,
+                  "cornerRadius": 26,
                   "gap": 2,
-                  "padding": 6,
+                  "padding": [
+                    4,
+                    6
+                  ],
                   "children": [
                     {
                       "type": "frame",
@@ -21773,8 +21644,10 @@
                           "type": "frame",
                           "id": "R3EZf",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -21796,7 +21669,7 @@
                                   "name": "Traço grid",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -21812,16 +21685,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "eGYnH",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Início"
                         }
                       ]
                     },
@@ -21839,8 +21702,10 @@
                           "type": "frame",
                           "id": "tugWw",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -21862,7 +21727,7 @@
                                   "name": "Traço utensils",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -21878,16 +21743,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "mLGIi",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Nutrição"
                         }
                       ]
                     },
@@ -21905,8 +21760,10 @@
                           "type": "frame",
                           "id": "ukdUK",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -21928,7 +21785,7 @@
                                   "name": "Traço dumbbell",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -21944,16 +21801,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "otfPY",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Treino"
                         }
                       ]
                     },
@@ -21971,8 +21818,10 @@
                           "type": "frame",
                           "id": "RaXdE",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "#00000000",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -21994,7 +21843,7 @@
                                   "name": "Traço chart",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$text-muted",
+                                  "stroke": "$hare",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -22010,16 +21859,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "OPGgp",
-                          "name": "LabelTab",
-                          "fill": "$text-muted",
-                          "fontFamily": "Nunito",
-                          "fontSize": 10.5,
-                          "fontWeight": "600",
-                          "content": "Progresso"
                         }
                       ]
                     },
@@ -22037,8 +21876,10 @@
                           "type": "frame",
                           "id": "F5f1Gp",
                           "name": "Indicador",
-                          "width": 46,
-                          "height": 30,
+                          "width": 34,
+                          "height": 34,
+                          "stroke": "#00000000",
+                          "strokeAlignment": "inner",
                           "fill": "$accent-soft",
                           "cornerRadius": 99,
                           "justifyContent": "center",
@@ -22060,7 +21901,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -22081,7 +21922,7 @@
                                   "name": "Traço person",
                                   "width": 20,
                                   "height": 20,
-                                  "stroke": "$accent",
+                                  "stroke": "$accent-deep",
                                   "strokeWidth": 1.6666666666666667,
                                   "strokeLinecap": "round",
                                   "strokeLinejoin": "round",
@@ -22097,16 +21938,6 @@
                               ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "id": "gJZ3n",
-                          "name": "LabelTab",
-                          "fill": "$accent",
-                          "fontFamily": "Baloo 2",
-                          "fontSize": 10.5,
-                          "fontWeight": "800",
-                          "content": "Perfil"
                         }
                       ]
                     }
