@@ -1,0 +1,23 @@
+{
+  "skill_name": "pen-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Passa os ecrãs principais da app para o template.pen no estilo Apple Glass, a partir do código real (desktop/src e mobile/src). Não inventes cores nem textos.",
+      "expected_output": "Tokens definidos antes dos ecrãs, shell consistente nas 12+ frames, fundo preto sólido com materiais de vidro, acento branco (sem azul/roxo), ícones de traço do sistema (zero glifos Unicode), textos reais em pt-PT, screenshots de verificação e ficheiro gravado com inventário final.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Faz a splash screen e as animações do microfone no pen, com os valores reais do código (globals.css e o microfone no mobile).",
+      "expected_output": "Frames de splash mobile e desktop, tabela de tokens de motion com durações/curvas reais (fade-up 180ms, breathe 1600ms, ripple 2000ms delays 0/650/1300ms, reduced-motion) e storyboard splash→Home com estados datados; verificação por screenshot.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Reorganiza o template.pen para fazer sentido e limpa as propostas antigas no fim, sem perder nenhum ecrã convertido.",
+      "expected_output": "Ordem de páginas e grelhas por ordem de leitura, camadas alinhadas, tabelas principais full-height com scroll interno, capa/índice e contagens atualizadas, propostas só apagadas depois de convertidas e inventário final confirmado.",
+      "files": []
+    }
+  ]
+}
